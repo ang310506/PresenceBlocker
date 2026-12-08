@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Presence Blocker</string>
+    <string name="accessibility_description">Detects which app is on screen so Presence Blocker can cover it once your daily limit is reached. It does not read screen content and sends nothing anywhere.</string>
+</resources>
